@@ -87,20 +87,22 @@ const data = {
     endYear: job.endYear ?? null,
     highlights: job.highlights ?? []
   })),
-  education: education.filter((edu) => edu.inPdfCv).map((edu) => ({
-    degree: edu.degree,
-    field: edu.field,
-    institution: edu.institution,
-    location: edu.location,
-    startYear: edu.startYear,
-    endYear: edu.endYear ?? null,
-    thesis: edu.thesis ?? null,
-    theses: edu.theses ?? null,
-    advisor: edu.advisor ?? null,
-    gpa: null,
-    distinction: edu.distinction ?? null,
-    scholarship: edu.scholarship ?? null
-  })),
+  education: education
+    .filter((edu) => edu.inPdfCv)
+    .map((edu) => ({
+      degree: edu.degree,
+      field: edu.field,
+      institution: edu.institution,
+      location: edu.location,
+      startYear: edu.startYear,
+      endYear: edu.endYear ?? null,
+      thesis: edu.thesis ?? null,
+      theses: edu.theses ?? null,
+      advisor: edu.advisor ?? null,
+      gpa: null,
+      distinction: edu.distinction ?? null,
+      scholarship: edu.scholarship ?? null
+    })),
   publications: sortedPubs
     .filter((pub) => pub.type !== 'thesis')
     .map((pub) => ({

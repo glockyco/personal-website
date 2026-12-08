@@ -1,12 +1,7 @@
 import { browser } from '$app/environment';
 
 export type ThemeId =
-  | 'indigo-light'
-  | 'indigo-dark'
-  | 'navy-light'
-  | 'navy-dark'
-  | 'warm-light'
-  | 'warm-dark';
+  'indigo-light' | 'indigo-dark' | 'navy-light' | 'navy-dark' | 'warm-light' | 'warm-dark';
 
 export interface ThemeOption {
   id: ThemeId;

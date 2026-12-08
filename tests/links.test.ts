@@ -6,7 +6,10 @@ import { linkParts } from '../src/lib/links.ts';
 test('a URL ending a sentence links without the period', () => {
   assert.deepStrictEqual(linkParts('Available at https://github.com/glockyco/Teralizer.'), [
     { text: 'Available at ' },
-    { text: 'https://github.com/glockyco/Teralizer', href: 'https://github.com/glockyco/Teralizer' },
+    {
+      text: 'https://github.com/glockyco/Teralizer',
+      href: 'https://github.com/glockyco/Teralizer'
+    },
     { text: '.' }
   ]);
 });

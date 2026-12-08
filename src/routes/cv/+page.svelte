@@ -81,7 +81,9 @@
       <h1>{profile.name}</h1>
       <p class="header-subtitle">{profile.tagline}</p>
       <p class="header-meta">
-        <a href={profile.employment.organization.url}>{profile.employment.organization.shortName}</a>
+        <a href={profile.employment.organization.url}>
+          {profile.employment.organization.shortName}
+        </a>
         &middot; PhD candidate at
         <a href={profile.doctorate.institution.url}>{profile.doctorate.institution.name}</a>
         &middot; Expected graduation: {profile.doctorate.expectedGraduation}
@@ -362,10 +364,10 @@
         <div class="service-detail">
           {#each outreachService as s (s.venue)}
             <div class="service-outreach-item">
-              <span class="service-venue"
-                >{s.venue}{#if s.year}
-                  ({s.year}){/if}</span
-              >
+              <span class="service-venue">
+                {s.venue}{#if s.year}
+                  ({s.year}){/if}
+              </span>
               {#if s.note}
                 — {s.note}{/if}
             </div>

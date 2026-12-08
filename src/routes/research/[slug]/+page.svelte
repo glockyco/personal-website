@@ -107,8 +107,9 @@
   </div>
   {#each pub.abstract.split('\n') as paragraph, i (i)}
     <p class="abstract-text">
-      {#each linkParts(paragraph) as part, j (j)}{#if part.href}<a href={part.href}>{part.text}</a
-          >{:else}{part.text}{/if}{/each}
+      {#each linkParts(paragraph) as part, j (j)}{#if part.href}<a href={part.href}>
+            {part.text}
+          </a>{:else}{part.text}{/if}{/each}
     </p>
   {/each}
 </section>
