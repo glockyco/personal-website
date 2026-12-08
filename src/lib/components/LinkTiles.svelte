@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { PageLink } from '$lib/page-links';
+  import type { PageLink } from '#lib/page-links.js';
 
   /** `primary` is the page's main thing, such as the paper itself, and stands first. */
   const { primary, links }: { primary?: PageLink; links: PageLink[] } = $props();

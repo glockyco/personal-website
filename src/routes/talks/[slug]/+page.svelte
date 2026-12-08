@@ -1,9 +1,9 @@
 <script lang="ts">
-  import LinkTiles from '$lib/components/LinkTiles.svelte';
-  import Seo from '$lib/components/Seo.svelte';
-  import { formatTalkDate, talkKindLabels } from '$lib/data/talks';
-  import { talkLinks } from '$lib/page-links';
-  import { breadcrumbJsonLd, talkJsonLd } from '$lib/seo/jsonld';
+  import LinkTiles from '#lib/components/LinkTiles.svelte';
+  import Seo from '#lib/components/Seo.svelte';
+  import { formatTalkDate, talkKindLabels } from '#lib/data/talks.js';
+  import { talkLinks } from '#lib/page-links.js';
+  import { breadcrumbJsonLd, talkJsonLd } from '#lib/seo/jsonld.js';
 
   const { data } = $props();
   const talk = $derived(data.talk);

@@ -1,7 +1,7 @@
 <script lang="ts">
   import { page } from '$app/state';
-  import { profile } from '$lib/data/profile';
-  import monogram from '$lib/assets/monogram.png';
+  import { profile } from '#lib/data/profile.js';
+  import monogram from '#lib/assets/monogram.png';
 
   const navLinks = [
     { href: '/research/', label: 'Research' },

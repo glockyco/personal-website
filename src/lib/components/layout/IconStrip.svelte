@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { profile } from '$lib/data/profile';
+  import { profile } from '#lib/data/profile.js';
   import ThemePicker from './ThemePicker.svelte';
   import CopyEmail from './CopyEmail.svelte';
 </script>

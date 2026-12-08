@@ -3,10 +3,10 @@
  *
  * This is the single source of truth for the canonical site URL, default
  * Open Graph image, and locale. Other SEO modules (`jsonld.ts`,
- * `$lib/components/Seo.svelte`), the sitemap, and robots.txt all read
+ * `#lib/components/Seo.svelte`), the sitemap, and robots.txt all read
  * from here so the public domain and brand metadata stay in sync.
  */
-import { profile } from '$lib/data/profile';
+import { profile } from '#lib/data/profile.js';
 
 export const SITE_URL = 'https://glockyco.com';
 

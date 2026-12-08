@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { theme, themes } from '$lib/state/theme.svelte';
+  import { theme, themes } from '#lib/state/theme.svelte.js';
 
   let open = $state(false);
 

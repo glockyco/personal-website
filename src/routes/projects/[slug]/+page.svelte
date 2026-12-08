@@ -1,12 +1,12 @@
 <script lang="ts">
   import { page } from '$app/state';
-  import { heroes } from '$lib/assets/screenshots/index';
-  import LinkTiles from '$lib/components/LinkTiles.svelte';
-  import Seo from '$lib/components/Seo.svelte';
-  import { projectLinks } from '$lib/page-links';
-  import { breadcrumbJsonLd, projectJsonLd } from '$lib/seo/jsonld';
+  import { heroes } from '#lib/assets/screenshots/index.js';
+  import LinkTiles from '#lib/components/LinkTiles.svelte';
+  import Seo from '#lib/components/Seo.svelte';
+  import { projectLinks } from '#lib/page-links.js';
+  import { breadcrumbJsonLd, projectJsonLd } from '#lib/seo/jsonld.js';
 
-  const { project } = $derived(page.data as { project: import('$lib/data/projects').Project });
+  const { project } = $derived(page.data as { project: import('#lib/data/projects.js').Project });
   const links = $derived(projectLinks(project));
 
   /** Embed URL with dark theme forced for supported sites */

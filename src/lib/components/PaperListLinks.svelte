@@ -1,7 +1,7 @@
 <script lang="ts">
-  import LinkIcon from '$lib/components/LinkIcon.svelte';
-  import { paperListLinks } from '$lib/page-links';
-  import type { Publication } from '$lib/data/publications';
+  import LinkIcon from '#lib/components/LinkIcon.svelte';
+  import { paperListLinks } from '#lib/page-links.js';
+  import type { Publication } from '#lib/data/publications.js';
 
   /** A publication's links on one line, for the lists of publications. */
   const { pub }: { pub: Publication } = $props();

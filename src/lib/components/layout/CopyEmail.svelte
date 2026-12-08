@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { browser } from '$app/environment';
-  import { PUBLIC_CONTACT_EMAIL_B64 } from '$env/static/public';
+  import { browser } from '$app/env';
+  import { PUBLIC_CONTACT_EMAIL_B64 } from '$app/env/public';
 
   let { variant }: { variant: 'icon' | 'text' } = $props();
 

@@ -1,4 +1,4 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 
 export type ThemeId =
   'indigo-light' | 'indigo-dark' | 'navy-light' | 'navy-dark' | 'warm-light' | 'warm-dark';

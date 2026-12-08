@@ -1,12 +1,12 @@
 <script lang="ts">
-  import { profile } from '$lib/data/profile';
-  import profilePhoto from '$lib/assets/profile.png';
-  import { sortedPublications } from '$lib/data/publications';
-  import { projects } from '$lib/data/projects';
-  import { thumbnails } from '$lib/assets/screenshots/index';
-  import PaperListLinks from '$lib/components/PaperListLinks.svelte';
-  import Seo from '$lib/components/Seo.svelte';
-  import { personJsonLd, websiteJsonLd } from '$lib/seo/jsonld';
+  import { profile } from '#lib/data/profile.js';
+  import profilePhoto from '#lib/assets/profile.png';
+  import { sortedPublications } from '#lib/data/publications.js';
+  import { projects } from '#lib/data/projects.js';
+  import { thumbnails } from '#lib/assets/screenshots/index.js';
+  import PaperListLinks from '#lib/components/PaperListLinks.svelte';
+  import Seo from '#lib/components/Seo.svelte';
+  import { personJsonLd, websiteJsonLd } from '#lib/seo/jsonld.js';
 
   // Featured publications use the default reverse-chronological order.
   const featuredPubs = sortedPublications.filter((p) => p.featured);
