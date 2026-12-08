@@ -91,7 +91,8 @@
   <meta name="twitter:image:alt" content={imageAlt} />
 
   {#each ldArray as ld, index (index)}
-    <svelte:element this={scriptTag} type="application/ld+json">{JSON.stringify(ld)}</svelte:element
-    >
+    <svelte:element this={scriptTag} type="application/ld+json">
+      {JSON.stringify(ld)}
+    </svelte:element>
   {/each}
 </svelte:head>
