@@ -1,13 +1,13 @@
 <script lang="ts">
-  import Seo from '$lib/components/Seo.svelte';
+  import Seo from '#lib/components/Seo.svelte';
   import {
     formatTalkDate,
     papersOfTalk,
     sortedTalks,
     talkKindLabels,
     talkPath
-  } from '$lib/data/talks';
-  import { breadcrumbJsonLd } from '$lib/seo/jsonld';
+  } from '#lib/data/talks.js';
+  import { breadcrumbJsonLd } from '#lib/seo/jsonld.js';
 </script>
 
 <Seo

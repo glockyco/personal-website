@@ -7,10 +7,10 @@
  * so each SERP-relevant schema (`Person`, `WebSite`, `ScholarlyArticle`,
  * `CreativeWork`, `BreadcrumbList`) declares its required fields up front.
  */
-import { profile } from '$lib/data/profile';
-import type { Publication } from '$lib/data/publications';
-import type { Project } from '$lib/data/projects';
-import type { Talk } from '$lib/data/talks';
+import { profile } from '#lib/data/profile.js';
+import type { Publication } from '#lib/data/publications.js';
+import type { Project } from '#lib/data/projects.js';
+import type { Talk } from '#lib/data/talks.js';
 import { SAME_AS, SITE_AUTHOR, SITE_NAME, SITE_URL, absoluteUrl, canonicalUrl } from './site';
 
 export interface BreadcrumbItem {

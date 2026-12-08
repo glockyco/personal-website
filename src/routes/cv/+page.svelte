@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { profile } from '$lib/data/profile';
-  import profilePhoto from '$lib/assets/profile.png';
-  import { sortedPublications } from '$lib/data/publications';
-  import { projects } from '$lib/data/projects';
+  import { profile } from '#lib/data/profile.js';
+  import profilePhoto from '#lib/assets/profile.png';
+  import { sortedPublications } from '#lib/data/publications.js';
+  import { projects } from '#lib/data/projects.js';
   import {
     researchSummary,
     workExperience,
@@ -11,9 +11,9 @@
     supervision,
     academicService,
     skills
-  } from '$lib/data/cv';
-  import Seo from '$lib/components/Seo.svelte';
-  import { breadcrumbJsonLd } from '$lib/seo/jsonld';
+  } from '#lib/data/cv.js';
+  import Seo from '#lib/components/Seo.svelte';
+  import { breadcrumbJsonLd } from '#lib/seo/jsonld.js';
 
   const allPubs = sortedPublications;
 

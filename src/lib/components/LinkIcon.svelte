@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { LinkKind } from '$lib/page-links';
+  import type { LinkKind } from '#lib/page-links.js';
 
   const { kind }: { kind: LinkKind } = $props();
 </script>

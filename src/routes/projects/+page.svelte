@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { projects } from '$lib/data/projects';
-  import { thumbnails } from '$lib/assets/screenshots/index';
-  import Seo from '$lib/components/Seo.svelte';
-  import { breadcrumbJsonLd } from '$lib/seo/jsonld';
+  import { projects } from '#lib/data/projects.js';
+  import { thumbnails } from '#lib/assets/screenshots/index.js';
+  import Seo from '#lib/components/Seo.svelte';
+  import { breadcrumbJsonLd } from '#lib/seo/jsonld.js';
 </script>
 
 <Seo

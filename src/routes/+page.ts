@@ -1,4 +1,4 @@
-import type { Section } from '$lib/state/sections.svelte';
+import type { Section } from '#lib/state/sections.svelte.js';
 
 export function load() {
   const sections: Section[] = [

@@ -1,5 +1,5 @@
-import { publications, projects, talks, talkPath } from '$lib/data';
-import { SITE_URL } from '$lib/seo/site';
+import { publications, projects, talks, talkPath } from '#lib/data/index.js';
+import { SITE_URL } from '#lib/seo/site.js';
 
 const staticRoutes = ['/', '/research/', '/talks/', '/projects/', '/cv/'];
 

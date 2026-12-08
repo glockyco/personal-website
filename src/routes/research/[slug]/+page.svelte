@@ -1,12 +1,12 @@
 <script lang="ts">
-  import CiteSection from '$lib/components/CiteSection.svelte';
-  import LinkTiles from '$lib/components/LinkTiles.svelte';
-  import Seo from '$lib/components/Seo.svelte';
-  import TalkRows from '$lib/components/TalkRows.svelte';
-  import { linkParts } from '$lib/links';
-  import { paperLinks, paperPdfLink, paperPosterLink } from '$lib/page-links';
-  import { breadcrumbJsonLd, scholarlyArticleJsonLd } from '$lib/seo/jsonld';
-  import { scholarMetaTags } from '$lib/seo/scholar';
+  import CiteSection from '#lib/components/CiteSection.svelte';
+  import LinkTiles from '#lib/components/LinkTiles.svelte';
+  import Seo from '#lib/components/Seo.svelte';
+  import TalkRows from '#lib/components/TalkRows.svelte';
+  import { linkParts } from '#lib/links.js';
+  import { paperLinks, paperPdfLink, paperPosterLink } from '#lib/page-links.js';
+  import { breadcrumbJsonLd, scholarlyArticleJsonLd } from '#lib/seo/jsonld.js';
+  import { scholarMetaTags } from '#lib/seo/scholar.js';
 
   const { data } = $props();
   const pub = $derived(data.pub);

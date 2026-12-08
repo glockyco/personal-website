@@ -41,7 +41,6 @@ import { existsSync, mkdirSync, statSync, writeFileSync } from 'fs';
 import { resolve, dirname } from 'path';
 import { fileURLToPath } from 'url';
 
-// Node can't resolve $lib aliases — import directly by path.
 import { projects } from '../src/lib/data/projects.ts';
 
 // ── Paths ─────────────────────────────────────────────────────────────────────

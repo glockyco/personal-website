@@ -4,7 +4,7 @@
    *
    * Every page renders this component with its own title/description/path
    * so the head accumulates from a single source of truth. Defaults pull
-   * from `$lib/seo/site` so callers only specify what differs from the
+   * from `#lib/seo/site` so callers only specify what differs from the
    * site-wide brand values.
    */
   import {
@@ -19,7 +19,7 @@
     SITE_NAME,
     absoluteUrl,
     canonicalUrl
-  } from '$lib/seo/site';
+  } from '#lib/seo/site.js';
 
   interface Props {
     /** `<title>`. Should already include the brand suffix per page conventions. */

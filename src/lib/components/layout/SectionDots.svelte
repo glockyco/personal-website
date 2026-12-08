@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { browser } from '$app/environment';
-  import type { Section } from '$lib/state/sections.svelte';
+  import { browser } from '$app/env';
+  import type { Section } from '#lib/state/sections.svelte.js';
 
   let { sections }: { sections: Section[] } = $props();
 

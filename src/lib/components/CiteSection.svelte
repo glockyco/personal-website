@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { bibtexEntry } from '$lib/bibtex';
-  import type { Publication } from '$lib/data/publications';
+  import { bibtexEntry } from '#lib/bibtex.js';
+  import type { Publication } from '#lib/data/publications.js';
 
   const { pub }: { pub: Publication } = $props();
 

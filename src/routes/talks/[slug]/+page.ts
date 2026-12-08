@@ -1,6 +1,6 @@
 import { error } from '@sveltejs/kit';
-import { papersOfTalk, talkPath, talks } from '$lib/data/talks';
-import type { Section } from '$lib/state/sections.svelte';
+import { papersOfTalk, talkPath, talks } from '#lib/data/talks.js';
+import type { Section } from '#lib/state/sections.svelte.js';
 
 export function entries() {
   return talks.filter((talk) => talkPath(talk)).map((talk) => ({ slug: talk.slug }));

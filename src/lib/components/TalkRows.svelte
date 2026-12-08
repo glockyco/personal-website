@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { formatTalkDate, talkKindLabels, talkPath, type Talk } from '$lib/data/talks';
+  import { formatTalkDate, talkKindLabels, talkPath, type Talk } from '#lib/data/talks.js';
 
   /** The talks of a paper, each with its title slide and a link to its page. */
   const { talks }: { talks: Talk[] } = $props();

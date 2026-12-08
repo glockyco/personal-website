@@ -1,6 +1,6 @@
 import { error } from '@sveltejs/kit';
-import { projects } from '$lib/data/projects';
-import type { Section } from '$lib/state/sections.svelte';
+import { projects } from '#lib/data/projects.js';
+import type { Section } from '#lib/state/sections.svelte.js';
 
 export function entries() {
   return projects.map((p) => ({ slug: p.slug }));

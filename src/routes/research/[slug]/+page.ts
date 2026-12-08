@@ -1,7 +1,7 @@
 import { error } from '@sveltejs/kit';
-import { publications, relatedPublications } from '$lib/data/publications';
-import { talksForPaper } from '$lib/data/talks';
-import type { Section } from '$lib/state/sections.svelte';
+import { publications, relatedPublications } from '#lib/data/publications.js';
+import { talksForPaper } from '#lib/data/talks.js';
+import type { Section } from '#lib/state/sections.svelte.js';
 
 export function entries() {
   return publications.map((p) => ({ slug: p.slug }));

@@ -6,7 +6,7 @@
  * one `citation_author` per author in order, the year as the date, and
  * the venue under the tag of the publication's kind.
  */
-import type { Publication } from '$lib/data/publications';
+import type { Publication } from '#lib/data/publications.js';
 import { absoluteUrl } from './site';
 
 export interface MetaTag {

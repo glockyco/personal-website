@@ -1,7 +1,6 @@
 ---
 paths:
   - 'src/routes/**'
-  - 'svelte.config.*'
   - 'vite.config.*'
 ---
 
@@ -29,17 +28,17 @@ Use `+page.ts` only. With adapter-static there is no runtime server, so
 `+page.server.ts` is misleading — it only runs at build time and offers
 no benefit over `+page.ts` for this project.
 
-`load` functions import and return already-validated data from `$lib/data/`:
+`load` functions import and return already-validated data from `#lib/data/`:
 
 ```ts
 // src/routes/research/+page.ts
-import { publications } from '$lib/data/publications';
+import { publications } from '#lib/data/publications.js';
 import type { PageLoad } from './$types';
 
 export const load: PageLoad = () => ({ publications });
 ```
 
-Zod validation belongs in `$lib/data/`, not in `load`.
+Zod validation belongs in `#lib/data/`, not in `load`.
 
 ## Browser API Guard
 
@@ -54,15 +53,16 @@ if (browser) {
 
 ## Loud Prerender Failures
 
-In `svelte.config.js`, make prerender failures fail the build explicitly:
+In the `sveltekit(...)` plugin options in `vite.config.ts`, make prerender failures fail the build
+explicitly:
 
 ```js
-kit: {
+sveltekit({
   prerender: {
     handleHttpError: 'fail',
-    handleMissingId: 'fail',
-  },
-},
+    handleMissingId: 'fail'
+  }
+});
 ```
 
 ## SSR-First Rendering

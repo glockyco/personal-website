@@ -1,7 +1,7 @@
 <script lang="ts">
   import '../app.css';
   import { page } from '$app/state';
-  import { Nav, IconStrip, SectionDots, Footer } from '$lib/components/layout';
+  import { Nav, IconStrip, SectionDots, Footer } from '#lib/components/layout/index.js';
 
   let { children } = $props();
 

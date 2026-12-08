@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { sortedPublications, aistProjects } from '$lib/data/publications';
-  import PaperListLinks from '$lib/components/PaperListLinks.svelte';
-  import Seo from '$lib/components/Seo.svelte';
-  import { breadcrumbJsonLd } from '$lib/seo/jsonld';
+  import { sortedPublications, aistProjects } from '#lib/data/publications.js';
+  import PaperListLinks from '#lib/components/PaperListLinks.svelte';
+  import Seo from '#lib/components/Seo.svelte';
+  import { breadcrumbJsonLd } from '#lib/seo/jsonld.js';
 
   const allPubs = sortedPublications;
 

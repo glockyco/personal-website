@@ -1,4 +1,4 @@
-import { DEFAULT_DESCRIPTION, SITE_NAME } from '$lib/seo/site';
+import { DEFAULT_DESCRIPTION, SITE_NAME } from '#lib/seo/site.js';
 
 export const prerender = true;
 
