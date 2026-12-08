@@ -13,6 +13,7 @@
     "lint": "eslint .",
     "test": "node --experimental-strip-types --test tests/*.test.ts",
     "format": "prettier --write .",
+    "format:check": "prettier --check .",
     "pdf": "node --experimental-strip-types scripts/generate-pdf.ts && vite build",
     "pdf:full": "vite build && node --env-file-if-exists=.env.local --experimental-strip-types scripts/generate-pdf.ts --full",
     "screenshots": "node --experimental-strip-types scripts/capture-screenshots.ts",
