@@ -52,5 +52,5 @@
   "dependencies": {
     "zod": "^4.3.6"
   },
-  "packageManager": "pnpm@12.26.0"
+  "packageManager": "pnpm@12.28.0"
 }
