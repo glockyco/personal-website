@@ -134,6 +134,7 @@ const rawProjects = [
     featured: false,
     inPdfCv: false,
     liveUrl: 'https://idle-raiders.compendiums.org/',
+    steamUrl: 'https://steamcommunity.com/sharedfiles/filedetails/?id=3861174128',
     techStack: ['Astro', 'React', 'TypeScript', 'IndexedDB', 'Cloudflare Workers']
   },
   {
