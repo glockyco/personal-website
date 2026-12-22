@@ -1,3 +1,5 @@
+import idleRaidersHero from './idle-raiders-hero.webp';
+import idleRaidersThumb from './idle-raiders-thumb.webp';
 import erenshorThumb from './erenshor-thumb.webp';
 import erenshorHero from './erenshor-hero.webp';
 import ancientKingdomsThumb from './ancient-kingdoms-thumb.webp';
@@ -23,6 +25,7 @@ export const thumbnails: Record<string, string> = {
   erenshor: erenshorThumb,
   'ancient-kingdoms': ancientKingdomsThumb,
   afallon: afallonThumb,
+  'idle-raiders': idleRaidersThumb,
   'the-bloodline': theBloodlineThumb,
   'u27-gazette': u27GazetteThumb,
   'fractured-realms-companion': fracturedRealmsCompanionThumb,
@@ -36,6 +39,7 @@ export const heroes: Record<string, string> = {
   erenshor: erenshorHero,
   'ancient-kingdoms': ancientKingdomsHero,
   afallon: afallonHero,
+  'idle-raiders': idleRaidersHero,
   'the-bloodline': theBloodlineHero,
   'u27-gazette': u27GazetteHero,
   'fractured-realms-companion': fracturedRealmsCompanionHero,
