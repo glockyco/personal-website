@@ -129,17 +129,12 @@ const rawProjects = [
   {
     slug: 'idle-raiders',
     title: 'Idle Raiders Compendium',
-    tagline:
-      'Searchable raid maps, loot tables and equipment comparisons for Idle Raiders: Second Run',
+    tagline: 'Interactive raid maps and a searchable wiki for Idle Raiders: Second Run',
     status: 'active' as const,
     featured: false,
     inPdfCv: false,
     liveUrl: 'https://idle-raiders.compendiums.org/',
-    techStack: ['Astro', 'React', 'TypeScript', 'IndexedDB', 'Cloudflare Workers'],
-    challenge:
-      'A player looking for a piece of gear needs to know where it drops and how its bonuses change as their party progresses.',
-    solution:
-      'I linked equipment to the enemies that drop it and marked their locations on raid maps. Players can compare up to three items at their chosen upgrade rank or import a save to use their own party. Save data stays in the browser.'
+    techStack: ['Astro', 'React', 'TypeScript', 'IndexedDB', 'Cloudflare Workers']
   },
   {
     slug: 'the-bloodline',
